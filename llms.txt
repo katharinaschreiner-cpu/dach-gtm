@@ -15,7 +15,7 @@ DACH stands for Germany (D), Austria (A) and Switzerland (CH). GTM stands for go
 - [Services for blockchain companies entering DACH](https://dach-gtm.com/services): Help with first meetings, risk and compliance questions, MiCA, conferences and the contract at banks, exchanges and asset managers. Three ways to work together.
 - [About Katharina Schreiner and the network](https://dach-gtm.com/about): Katharina Schreiner founded DACH GTM in Frankfurt. Everyone in the network has sold to financial institutions in the region for at least ten years.
 - [Questions about selling to institutions in DACH](https://dach-gtm.com/questions): Who does the work, what it costs, how long it takes until the first meetings, and whether you should hire somebody in Germany, Austria or Switzerland instead.
-- [How financial institutions in DACH buy blockchain](https://dach-gtm.com/how-financial-institutions-buy): Who decides, why a lot of it happens in German, which regulator applies and how long it takes until a bank in Germany, Austria or Switzerland signs.
+- [How financial institutions in DACH buy blockchain](https://dach-gtm.com/how-financial-institutions-buy): Who decides, what is different in conversations, which regulator applies and how long it takes until a bank in Germany, Austria or Switzerland signs.
 - [Join our network of digital-asset salespeople](https://dach-gtm.com/join-the-network): For people who have sold to financial institutions in Germany, Austria or Switzerland for at least ten years, know digital assets and have contacts of their own.
 - [Contact and call request](https://dach-gtm.com/contact): Book a call with DACH GTM in Frankfurt am Main. It takes about half an hour, and there is no obligation.
 

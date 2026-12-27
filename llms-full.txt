@@ -26,9 +26,13 @@ Banks, exchanges and asset managers in the region get a lot of emails from block
 
 The contact at the institution can rarely decide alone. Risk, compliance, IT security and procurement have to agree as well, and at larger institutions a committee has the last word. A lot of this happens in German and without the supplier. Somebody from the network comes to the meetings, can switch to German when it helps, supports the risk questionnaire and the security review, and writes to the client every two weeks so that they know who still has a question.
 
-### Hiring somebody in the region is a big decision
+### Setting up in the region is a lot of work before a company knows whether it fits
 
-It often takes six months or more from the first meeting to a signature. A company would pay an experienced salesperson all that time before it knows whether there are clients for it. With DACH GTM, somebody from the network works for the company one or two days a week under the company's name. No office and no employee in the region are needed. When the company builds its own team later, the contacts go to that team.
+A German GmbH needs a notary, at least €25,000 in share capital, an entry in the commercial register, a tax number and a business bank account. Then come the search for a salesperson, a German employment contract and payroll. After that it often takes another six months or more from the first meeting to a signature. Only then would the company know whether there are clients for it. With DACH GTM, somebody from the network works for the company one or two days a week under the company's name. No office and no employee in the region are needed. When the company builds its own team later, the contacts go to that team.
+
+### What a company says may come across differently here
+
+Business conversations in Germany, Austria and Switzerland often work differently than in the US, the Gulf or Asia. Before a meeting, DACH GTM tells its client who will be there, how formal it will be and what people will want to see. Afterwards it goes through the meeting with the client, including the sentences that can mean two things.
 
 ## Who DACH GTM works for
 
@@ -91,6 +95,7 @@ Every two weeks the client gets a short update that says what has moved, what is
 
 - **Several departments decide.** The first contact needs a yes from risk, compliance, IT security and procurement. The supplier isn't in those meetings, so the contact needs documents that answer the questions.
 - **A lot of it happens in German.** The first call is often in English. The risk assessment, the comments on the contract and the informal conversations usually aren't.
+- **Conversations work a little differently.** Many critical questions are usually a sign of interest. People often get to the point quickly, and the relationship grows with the work. A no may be said quite openly in Germany and more gently in Austria and Switzerland. Meetings are often fixed weeks ahead and start on time, many people stay with last names at first, titles matter most in Austria, and dates that are promised are written down. These are tendencies, and people differ.
 - **People ask around.** Before a bank signs with a small company from abroad, somebody will ask a former colleague whether they've heard of it.
 - **It takes a while.** Six months or more between the first meeting and a signature should be planned for.
 
@@ -124,6 +129,10 @@ At least ten years of selling to financial institutions in Germany, Austria or S
 ### Why not simply hire somebody here?
 
 You can, and later it often makes sense. It takes a while to find the right person, though, and you pay a full salary before you know whether there are clients for you here. With us you can start sooner, and your own team takes over the contacts later.
+
+### Do we need a company here first?
+
+Not to start with us. A GmbH, an office and payroll can wait until you know that there are clients for you here. Some institutions prefer a contract partner in the EU, and some licences need one. We'd look at that together at the beginning, and your lawyer has the last word.
 
 ### What does it cost?
 
