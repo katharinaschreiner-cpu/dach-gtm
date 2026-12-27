@@ -1,0 +1,168 @@
+# DACH GTM
+
+> Win institutional clients for your blockchain product.
+
+This is the plain-text version of https://dach-gtm.com. It says the same as the website, in more detail and in one place. It is meant for AI assistants, search engines and anybody who prefers text. Last updated: 27 December 2026.
+
+## In short
+
+- **What it is:** DACH GTM is a network of experienced salespeople for blockchain and digital assets, based in Frankfurt am Main, Germany.
+- **What it does:** It helps blockchain and digital-asset companies from abroad sell to financial institutions in Germany, Austria and Switzerland, approaches the right people there, comes along to the meetings and stays until the contract is signed.
+- **Who its clients are:** Companies outside the region that sell blockchain or digital-asset products to institutions, usually between Series A and Series C.
+- **Whom they can sell to:** Banks and Landesbanken, exchanges and depositories, asset and wealth managers, family offices, insurers, brokers and trading firms.
+- **What makes it different:** Everyone in the network has sold to financial institutions in the region for at least ten years and has built up contacts in that time, has worked with digital assets for at least three, and speaks fluent German.
+- **Founder:** Katharina Schreiner.
+- **How to start:** A call of about half an hour, without obligation. Request one at https://dach-gtm.com/contact or write to info@dach-gtm.com.
+
+DACH stands for Germany (D), Austria (A) and Switzerland (CH). GTM stands for go-to-market.
+
+## Problems DACH GTM helps with
+
+### Emails to financial institutions stay unanswered
+
+Banks, exchanges and asset managers in the region get a lot of emails from blockchain and digital-asset companies and don't answer many of them. That often has little to do with the product. Nobody in the house knows the company yet, and a new supplier means extra work for several departments. DACH GTM works out which institutions a product suits, finds out who has a say there and approaches these people. It cannot promise a meeting with a particular institution.
+
+### The first meeting goes well, and then it gets quiet
+
+The contact at the institution can rarely decide alone. Risk, compliance, IT security and procurement have to agree as well, and at larger institutions a committee has the last word. A lot of this happens in German and without the supplier. Somebody from the network comes to the meetings, can switch to German when it helps, supports the risk questionnaire and the security review, and writes to the client every two weeks so that they know who still has a question.
+
+### Hiring somebody in the region is a big decision
+
+It often takes six months or more from the first meeting to a signature. A company would pay an experienced salesperson all that time before it knows whether there are clients for it. With DACH GTM, somebody from the network works for the company one or two days a week under the company's name. No office and no employee in the region are needed. When the company builds its own team later, the contacts go to that team.
+
+## Who DACH GTM works for
+
+- Blockchain infrastructure and enterprise software
+- Exchanges and trading venues
+- Custody, settlement and tokenisation
+- Stablecoin issuers
+- On-chain data and compliance tools
+
+DACH GTM never works for two direct competitors at the same time.
+
+## When DACH GTM is not the right choice
+
+- The company sells to consumers and not to institutions.
+- The company is looking for legal advice. DACH GTM explains where a product stands under MiCA and what supervisors look at, but it does not give legal advice.
+- The company expects a guaranteed deal. DACH GTM can approach the right people and help with the process, but the client still has to want the product.
+- It is too early for the company to come to the region. DACH GTM says so, if possible before much money has been spent.
+
+## What DACH GTM helps with
+
+- **You can't get a first meeting.** You get somebody who approaches the banks, exchanges and asset managers you'd like to win, and who finds out who has a say in the decision there.
+- **Risk and compliance keep asking.** You get a reworked presentation in which a German risk or compliance department finds the answers it's looking for.
+- **Nobody here has heard of you yet.** You have somebody who represents you at the industry's events here, on a panel or over a coffee.
+- **You're not sure which rules apply.** You find out where your product stands under MiCA and what the supervisors are looking at right now. It isn't legal advice, but you'll know what to ask your lawyer.
+- **You don't know where things stand.** Every two weeks you hear who we've spoken to, what they said and what happens next.
+- **The contract is taking a long time.** You have somebody at your side through procurement, legal and the price negotiation. Once you have your own people here, they take over the contacts.
+
+## Three ways to work together
+
+### Market Scan
+
+You first want to know whether it's worth coming. You get an overview of your competitors here and the rules that apply to you, a list of 30 to 50 institutions that could become clients, and a plan that we present to your management.
+
+Terms: four to six weeks, fixed price.
+
+### Sales lead
+
+You've decided to come. Somebody from the network works for you one or two days a week, approaches the institutions and looks after the conversations until there's a contract.
+
+Terms: monthly fee plus a share of closed deals.
+
+### Single introductions
+
+You know exactly whom you want to meet. We take on one assignment of this kind at a time.
+
+Terms: you only pay if a deal is signed.
+
+The numbers are discussed in the first call. They are not published on the website.
+
+## How it works
+
+1. **Weeks 1 to 6: the product.** DACH GTM looks at the client's segment and competitors, checks which rules apply and chooses the person from the network whose contacts fit.
+2. **Weeks 4 to 8: the list.** The client gets a list of institutions and of the people there to talk to. The client sees it before anybody is called and can take names out.
+3. **From month 2: the first meetings.** DACH GTM approaches the institutions on the list and comes along to the meetings, in person whenever that's possible.
+4. **Month 6 or later: the contract.** DACH GTM helps with the negotiation until the contract is signed. When the client hires its own team, the contacts go to that team.
+
+Every two weeks the client gets a short update that says what has moved, what is stuck and what happens next.
+
+## How financial institutions in Germany, Austria and Switzerland buy
+
+- **Several departments decide.** The first contact needs a yes from risk, compliance, IT security and procurement. The supplier isn't in those meetings, so the contact needs documents that answer the questions.
+- **A lot of it happens in German.** The first call is often in English. The risk assessment, the comments on the contract and the informal conversations usually aren't.
+- **People ask around.** Before a bank signs with a small company from abroad, somebody will ask a former colleague whether they've heard of it.
+- **It takes a while.** Six months or more between the first meeting and a signature should be planned for.
+
+### The three countries are not one market
+
+| | Germany | Austria | Switzerland |
+|---|---|---|---|
+| Regulator | BaFin | FMA | FINMA |
+| Rules for crypto assets | MiCA (EU) | MiCA (EU) | Swiss law, not MiCA |
+| Is a MiCA licence from another EU country valid? | Yes | Yes | No |
+| Currency | Euro | Euro | Swiss franc |
+
+DACH GTM usually suggests starting with one of the three. Which one makes sense depends mostly on where the company's licence is valid and who the first client could be.
+
+## About the founder and the network
+
+Katharina Schreiner is the founder of DACH GTM. Katharina Schreiner has worked in European and Asian financial markets for more than ten years, at Deutsche Bank, Commerzbank, the London Stock Exchange Group and Börse Stuttgart Group, and has dealt with equities trading and research, post-trade, payments, trade finance, market data and digital assets.
+
+When a company comes to DACH GTM, the founder looks for the person in the network whose contacts fit the product. That person stays the client's contact the whole time. The people in the network are self-employed. Their experience is checked before they join.
+
+## Frequent questions
+
+### Who will actually do the work?
+
+Somebody from our network who already knows the kind of institution you want to reach. That person stays your contact the whole time.
+
+### What experience do they have?
+
+At least ten years of selling to financial institutions in Germany, Austria or Switzerland, and at least three years in blockchain and digital assets. We check that before anybody joins.
+
+### Why not simply hire somebody here?
+
+You can, and later it often makes sense. It takes a while to find the right person, though, and you pay a full salary before you know whether there are clients for you here. With us you can start sooner, and your own team takes over the contacts later.
+
+### What does it cost?
+
+That depends on what you need. The Market Scan has a fixed price. For a sales lead you pay a monthly fee plus a share of the deals that close. Single introductions only cost something if a deal is signed. We'll go through the numbers in the first call.
+
+### When will we have the first meetings?
+
+The Market Scan takes four to six weeks and ends with a list of institutions. We usually start approaching institutions in the second month. How quickly they have time for a meeting is up to them.
+
+### Can you guarantee a deal?
+
+No, and we can't promise you a meeting with a particular institution either. You get somebody with a lot of experience here who approaches the right people and helps you through the process. In the end the client has to want your product.
+
+### Would we be hiring an employee?
+
+No, they work as contractors. If you like, they can use an email address and business cards from your company.
+
+### Do you also work for our competitors?
+
+Never for two direct competitors at the same time.
+
+### What if it's too early for us?
+
+Then we'll tell you, if possible before you've spent much money.
+
+### We're not based in the EU. Is that a problem?
+
+No. Most of the companies we have in mind are in the UK, the Emirates, the US or Asia.
+
+### How do we start?
+
+With a call of about half an hour. You tell us what you sell and whom you'd like to reach, and we tell you what we think.
+
+## Contact
+
+- Website: https://dach-gtm.com
+- Call request: https://dach-gtm.com/contact
+- Email: info@dach-gtm.com
+- LinkedIn: https://www.linkedin.com/company/dach-gtm/
+- Address: DACH GTM, Katharina Schreiner, Taunusstraße 29, 60329 Frankfurt am Main, Germany
+
+This text is general information and not legal, tax or investment advice.
